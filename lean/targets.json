@@ -9,5 +9,37 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261229-143629-FFA0-LongInducedPathsInCyclicObstructions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5996032006bb09d9de085a6eb2aee5e1683d5974aebca628e2f079470a62b849",
+      "source": {
+        "revision": "40e44de9010d6bafdd8cf5375779be29d4c30d18",
+        "path": "README.md",
+        "sha256": "918186ef3f8cccb7d4c70f9112c9977d4f406a1889bf251757304fcfdcf03665",
+        "authors": [
+          "Jan Goedgebeur",
+          "Jorik Jooken",
+          "Karolina Okrasa",
+          "Paweł Rzążewski",
+          "Oliver Schaudt"
+        ],
+        "locator": "PDF page 23, Section 6.4, Lemma 6.8",
+        "prior_credit": "Jan Goedgebeur, Jorik Jooken, Karolina Okrasa, Paweł Rzążewski and Oliver Schaudt construct the witnessing path in the proof of Lemma 6.8."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every odd integer $q \\ge 3$ and every integer $p \\ge 2q+1$, the graph $G_{q,p}$ has an induced subgraph isomorphic to the path on $3q-3$ vertices.",
+          "title": "Long induced paths witnessing the lower bound in cyclic obstruction graphs",
+          "value": "This is an unconditional lower bound witnessed by an explicit construction. A formal proof checks each ordered vertex and both directions of the adjacency relation in that witness. It provides independent evidence for the sharpness of the conjectured upper bound."
+        },
+        "zh": {
+          "statement": "对每个奇整数 $q \\ge 3$ 和每个整数 $p \\ge 2q+1$，图 $G_{q,p}$ 都有一个与含 $3q-3$ 个顶点的路径同构的诱导子图。",
+          "title": "循环障碍图中达到下界的长诱导路径",
+          "value": "核验这个构造可认证路径的每个顶点和全部邻接关系，并给出独立于猜想的下界。"
+        }
+      }
+    }
+  }
 }
