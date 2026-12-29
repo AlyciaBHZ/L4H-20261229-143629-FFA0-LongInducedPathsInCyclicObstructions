@@ -1,0 +1,79 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Let $q \\geq 3$ be odd. If $p \\geq 2q+1$, then $G_{q,p}$ contains $P_{3q-3}$ as an induced subgraph.",
+      "id": "main",
+      "lean_fragment": "∀ q p : Nat, 3 ≤ q → q % 2 = 1 → 2 * q + 1 ≤ p →\n  ∃ vertex : Fin (3 * q - 3) → Fin (q * p - 2),\n    (∀ i j, vertex i = vertex j → i = j) ∧\n      ∀ i j,\n        let d := max (vertex i).val (vertex j).val - min (vertex i).val (vertex j).val\n        (0 < d ∧ (d = 1 ∨ d + 1 = q * p - 2 ∨ d % q = q - 1)) ↔\n          i.val + 1 = j.val ∨ j.val + 1 = i.val",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-40e44de9010d6bafdd8cf5375779be29d4c30d18",
+  "reading": {
+    "en": {
+      "contribution": "This is an unconditional lower bound witnessed by an explicit construction. A formal proof checks each ordered vertex and both directions of the adjacency relation in that witness. It provides independent evidence for the sharpness of the conjectured upper bound.",
+      "credit": "Jan Goedgebeur, Jorik Jooken, Karolina Okrasa, Paweł Rzążewski and Oliver Schaudt construct the witnessing path in the proof of Lemma 6.8.",
+      "motivation": "This section studies the possible lengths of induced paths in a family constructed for graph coloring obstructions.",
+      "statement": "For every odd integer $q \\ge 3$ and every integer $p \\ge 2q+1$, the graph $G_{q,p}$ has an induced subgraph isomorphic to the path on $3q-3$ vertices.",
+      "title": "Long induced paths witnessing the lower bound in cyclic obstruction graphs"
+    },
+    "zh": {
+      "contribution": "形式化作者给出的路径构造可建立相应的精确下界。",
+      "credit": "保留原文作者及原构造、既有证明的出处。",
+      "motivation": "本节研究一族染色障碍图能够包含多长的诱导路径。",
+      "statement": "对每个奇整数 $q \\ge 3$ 和每个整数 $p \\ge 2q+1$，图 $G_{q,p}$ 都有一个与含 $3q-3$ 个顶点的路径同构的诱导子图。",
+      "title": "循环障碍图中达到下界的长诱导路径"
+    }
+  },
+  "repository": "lean4human/L4H-20261229-143629-FFA0-LongInducedPathsInCyclicObstructions",
+  "review_scope": {
+    "boundary_cases": "The triangle parameter with size parameter one gives a single vertex with no edge. The lower-bound statement starts at the stated size threshold, inclusively.",
+    "correspondence": {
+      "conclusion": "The proposition describes an injective vertex map that both preserves and reflects adjacency. Its range induces the specified path.",
+      "correspondence": "The labels of the path graph represent its vertices in path order. An induced occurrence gives an embedding by following those labels, and an embedding gives the induced occurrence by taking its range.",
+      "definitions": "The sorted vertex pair has positive unsigned difference. Its three allowable adjacency conditions are a consecutive pair, a wraparound pair, and a difference congruent to one less than the odd parameter. This agrees with the neighbor shifts in Section 6.1.",
+      "hypotheses": "The quantifiers range over natural numbers with the lower bounds in the statement. The parity hypothesis is retained where the odd parameter varies.",
+      "reviewer": "site-review-_sCkApQJ-F9xmnIg3HUeuAOTDsQrlLuGIzXjMYriHi4",
+      "scope": "The target requires one induced embedding for each admissible parameter pair above the specified threshold. The statement remains a lower bound independently of the conjecture.",
+      "source_statement": "For every odd integer $q \\ge 3$ and every integer $p \\ge 2q+1$, the graph $G_{q,p}$ has an induced subgraph isomorphic to the path on $3q-3$ vertices."
+    },
+    "dependencies": "The adjacency definition is from Section 6.1. The Lean proposition uses natural numbers and finite types.",
+    "domains": "Finite simple graphs on the interval of vertex labels and paths on the specified number of vertices.",
+    "nonvacuity": "The allowed parameter sets are nonempty. The path lengths are positive throughout the allowed domain, and the vertex count is unbounded as the size parameter increases.",
+    "preparer": "site-publication-40e44de9010d6bafdd8cf5375779be29d4c30d18",
+    "reviewer": "site-review-_sCkApQJ-F9xmnIg3HUeuAOTDsQrlLuGIzXjMYriHi4",
+    "source_sha256": "918186ef3f8cccb7d4c70f9112c9977d4f406a1889bf251757304fcfdcf03665",
+    "target_digest": "5996032006bb09d9de085a6eb2aee5e1683d5974aebca628e2f079470a62b849"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Jan Goedgebeur",
+      "Jorik Jooken",
+      "Karolina Okrasa",
+      "Paweł Rzążewski",
+      "Oliver Schaudt"
+    ],
+    "locator": "PDF page 23, Section 6.4, Lemma 6.8",
+    "path": "README.md",
+    "prior_credit": "Jan Goedgebeur, Jorik Jooken, Karolina Okrasa, Paweł Rzążewski and Oliver Schaudt construct the witnessing path in the proof of Lemma 6.8.",
+    "revision": "40e44de9010d6bafdd8cf5375779be29d4c30d18",
+    "sha256": "918186ef3f8cccb7d4c70f9112c9977d4f406a1889bf251757304fcfdcf03665"
+  },
+  "source_digest": "918186ef3f8cccb7d4c70f9112c9977d4f406a1889bf251757304fcfdcf03665",
+  "sources": {
+    "README.md": {
+      "sha256": "918186ef3f8cccb7d4c70f9112c9977d4f406a1889bf251757304fcfdcf03665"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∀ q p : Nat, 3 ≤ q → q % 2 = 1 → 2 * q + 1 ≤ p →\n  ∃ vertex : Fin (3 * q - 3) → Fin (q * p - 2),\n    (∀ i j, vertex i = vertex j → i = j) ∧\n      ∀ i j,\n        let d := max (vertex i).val (vertex j).val - min (vertex i).val (vertex j).val\n        (0 < d ∧ (d = 1 ∨ d + 1 = q * p - 2 ∨ d % q = q - 1)) ↔\n          i.val + 1 = j.val ∨ j.val + 1 = i.val\n)\n",
+    "state": "preparing",
+    "target_digest": "5996032006bb09d9de085a6eb2aee5e1683d5974aebca628e2f079470a62b849"
+  },
+  "target_id": "proposition"
+}

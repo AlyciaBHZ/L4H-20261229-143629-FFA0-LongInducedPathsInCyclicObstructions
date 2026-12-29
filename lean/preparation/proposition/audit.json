@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The equality p equals two q plus one is included. For q three and p seven the independently checked ordered labels zero, eight, sixteen, fifteen, four and twelve give an induced six-vertex path in nineteen vertices.",
+      "clause": "main",
+      "conclusion": "The existential gives an induced path with exactly three q minus three vertices, independently of Conjecture 6.7. Together with that conjecture it would prove the claimed sharp maximum at these sufficiently large sizes.",
+      "definitions": "Fin of three q minus three counts the path's vertices. Injection and the biconditional with successive path indices describe an induced subgraph of the graph on q p minus two labelled vertices, with exactly the required edges.",
+      "dependencies": "The independent reconstruction checks the complete Section 6.1 edge predicate, all label ranges, distinctness, ordinary difference-one edges and the cyclic exceptional pair. No upper-bound conjecture or computer-search certificate is needed.",
+      "hypotheses": "The odd q and inclusive size threshold match Lemma 6.8. They make every displayed natural subtraction positive on its intended argument and ensure the source's unreduced witness labels lie inside the host interval.",
+      "nonvacuity": "Every odd q at least three has arbitrarily many p above the threshold. The explicit q three endpoint realizes the injection, so neither an empty parameter range nor an impossible host is being used.",
+      "quantifiers": "For every natural q and p satisfying q at least three, q odd, and p at least two q plus one, the target asks for one map. The witness may depend on both parameters and is not fixed to one sample graph.",
+      "scope_and_credit": "The explicit construction and lower bound are proved by the current paper's five named authors in Lemma 6.8 on page 23. The form proved-in-source and written-proof reference are therefore appropriate for this item.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "377dab43bff0c332bd9459fe163535cf6581cc17a83961d0626e347eec94053f",
+  "repository": "lean4human/L4H-20261229-143629-FFA0-LongInducedPathsInCyclicObstructions",
+  "reviewer_operation": "site-review-_sCkApQJ-F9xmnIg3HUeuAOTDsQrlLuGIzXjMYriHi4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Lemma 6.8 and its proof occupy PDF page 23 of https://arxiv.org/pdf/2404.11704v2. The full target requires an injection of exactly three q minus three vertices and preserves and reflects all adjacency, for every odd q at least three and every p at least two q plus one. The independent source-only audit reconstructed the supplied witness and checked all three adjacency alternatives, including ordinary consecutive labels and the cyclic exceptional edge. At q equal to three and p equal to seven its labels are zero, eight, sixteen, fifteen, four and twelve in a nineteen-vertex graph; they have exactly the five path edges. This supports the claimed sufficient threshold, without asserting it is necessary. The source's local case-label and inequality typographical errors do not refute the witness, whose formulas were independently checked. The written-proof role at this actual proof passage and both publication languages are supported. The complete canonical target, both publication languages, the source quote, inclusive parameter guards, graph definition, injection and both induced-adjacency directions were checked. The refreshed exact manuscript digest and unchanged exact Lean digest bind this audit to the assigned revision eight.",
+  "source_digest": "918186ef3f8cccb7d4c70f9112c9977d4f406a1889bf251757304fcfdcf03665",
+  "target_id": "proposition"
+}
